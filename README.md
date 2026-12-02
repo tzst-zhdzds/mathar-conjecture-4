@@ -61,11 +61,11 @@ $$
 
 The coefficient of $u^2$ in $1+A+B$ counts all tilings with exactly two junctions. Substituting $b$ and extracting this coefficient gives
 
-$$
-[u^2](1+A+B)
+```math
+\left[u^2\right]\!\left(1+A+B\right)
 =\frac{x^2(1+9x+22x^2-13x^3-24x^4-5x^5+x^6)}
        {(1-x-x^2)^3}.
-$$
+```
 
 Separating the term $x^2$ yields the stated formula. This proves the identity for all $n$.
 
