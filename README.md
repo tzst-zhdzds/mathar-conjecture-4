@@ -122,7 +122,3 @@ for (let width = 2; width <= 14; width += 2) {
 ```
 
 </details>
-
-## Acknowledgment
-
-OpenAI's ChatGPT assisted in deriving the proof, writing the enumeration code, and preparing this note. The conjecture is due to Mathar. Whether this proof is the earliest remains unverified.
